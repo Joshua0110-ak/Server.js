@@ -10,7 +10,7 @@ app.get("/", (req, res) => {
 });
 
 
-app.post("/register", (req, res) => {
+app.post("/user", (req, res) => {
      const { name, email } = req.body;
      if (!name || !email) {
           return res.status(400).send("Name and email are required.");
